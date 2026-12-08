@@ -1,0 +1,9 @@
+# Large or machine-specific outputs.
+data/
+runs/
+results/
+logs/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

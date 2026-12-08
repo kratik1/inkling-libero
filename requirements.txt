@@ -1,0 +1,19 @@
+# Direct dependencies, pinned to the versions the reported runs used.
+# Install with: uv pip install -r requirements.txt --index-strategy unsafe-best-match
+--extra-index-url https://download.pytorch.org/whl/cpu
+# tinker-cookbook needs torch; the CPU wheel avoids pulling a CUDA build.
+torch==2.15.0+cpu
+tinker==0.40.0
+tinker-cookbook==0.7.1
+tml-renderers==0.4.2
+chz==0.4.0
+# LIBERO simulator. mujoco must be exactly 3.3.2 (see README, "Evaluation protocol").
+hf-libero==0.1.5
+robosuite==1.4.0
+mujoco==3.3.2
+numpy==2.4.6
+pillow==13.0.0
+pyarrow==26.0.1
+h5py==3.16.0
+huggingface_hub==2.4.0
+pytest==9.2.0
